@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Jake 👋
 
-<!--
-**jakewatts-eng/jakewatts-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I love designing and building systems, and my long-term goal is to create complete devices where hardware, software and AI work together.
 
-Here are some ideas to get you started:
+- 💻 Coding in **Java**, learning **C and Python** through Harvard's CS50x
+- 🔧 Next up: AI and hardware projects
+- 📍 Johannesburg, South Africa
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **[Pharmacy Management System](https://github.com/jakewatts-eng/pharmacy-management-system)**: a Java desktop app that runs a pharmacy's prescriptions, dispensing, stock and staff, with role-based dashboards
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/jakewatts-eng)
