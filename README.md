@@ -11,11 +11,8 @@ I like designing and building complete systems. My long-term goal is to make dev
 
 ### Projects
 
-**[Property Assistant](https://github.com/jakewatts-eng/property-assistant)** (Python, Gemini API, pytest)
-Replies to buyers' enquiries straight away so estate agents don't lose them. It understands messy South African budgets like "R1,2mil", finds matching listings, has the AI describe them, and checks every price the AI quotes against the real listings before the buyer sees it. It asks for POPIA consent before saving a buyer's details. 39 automated tests.
-
-**[Pharmacy Management System](https://github.com/jakewatts-eng/pharmacy-management-system)** (Java, Swing, MS Access, SQL)
-A desktop app that runs a pharmacy's prescriptions, dispensing, stock and staff, with a separate dashboard for each role. It flags allergies and out-of-stock items automatically and uses prepared statements against SQL injection. Built for my Grade 12 IT PAT.
+- **[Property Assistant](https://github.com/jakewatts-eng/property-assistant)**: an AI assistant that answers estate agents' buyer enquiries instantly (Python, Gemini API, pytest)
+- **[Pharmacy Management System](https://github.com/jakewatts-eng/pharmacy-management-system)**: a desktop app that runs a pharmacy's prescriptions, stock and staff (Java, Swing, SQL)
 
 ### Tools
 
